@@ -1,0 +1,20 @@
+# Gemini CLI
+.gemini/
+*.skill
+
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Rapp.history
+
+# Outputs
+*.png
+*.pdf
+*.csv
+*.json
+
+# OS files
+.DS_Store
+Thumbs.db
