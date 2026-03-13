@@ -1,6 +1,6 @@
 # calling-r Skill for Gemini CLI
 
-A specialized skill for **Gemini CLI** to perform statistical analysis, modeling, data science with `tidyverse`, and data visualization using `ggplot2` in R.
+A specialized skill for **Gemini CLI** to perform statistical analysis, modeling, data analysis, and data science with `tidyverse`, and data visualization using `ggplot2` in R.
 
 ## Features
 
@@ -12,14 +12,19 @@ A specialized skill for **Gemini CLI** to perform statistical analysis, modeling
 
 ## Installation
 
-1.  **Package the skill**:
-    If you have `skill-creator` installed, you can package the skill into a `.skill` file.
-2.  **Install locally**:
-    ```bash
-    gemini skills install calling-r.skill --scope workspace
-    ```
-3.  **Reload skills**:
-    Run `/skills reload` in your interactive Gemini CLI session.
+To install this skill globally (available in any project), run:
+
+```bash
+gemini skills install calling-r
+```
+
+To install it for a specific project only, use the `--scope workspace` flag:
+
+```bash
+gemini skills install calling-r --scope workspace
+```
+
+After installation, run `/skills reload` in your interactive Gemini CLI session (or restart the session).
 
 ## Usage
 
